@@ -1,6 +1,5 @@
-Welcome to the ssh-chat wiki!
-
-### List of servers
+## List of servers
 
 * chat.shazow.net
-* chat2.shazow.net
+
+Do you run a public ssh-chat server? Add it here.
