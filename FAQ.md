@@ -116,3 +116,5 @@ Use an editor that supports ANSI escape codes. For example:
 ```bash
 $ printf "\033[91mHello\033[0m world.\n" > motd.txt
 ```
+
+Will print "Hello" in red, then "world." in the default color.
