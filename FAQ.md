@@ -26,9 +26,8 @@ Next you'll need to setup your Go development environment. Check this article fo
 Long story short, something like this:
 
 ``` bash
-$ mkdir $HOME/work
-$ export GOPATH=$HOME/work  # Add this to your ~/.bashrc or similar
-$ go get github.com/shazow/ssh-chat
+$ export GOPATH=$HOME/go  # Add this to your ~/.bashrc or similar
+$ go get -u github.com/shazow/ssh-chat
 $ cd $GOPATH/src/github.com/shazow/ssh-chat
 $ make
 ```
