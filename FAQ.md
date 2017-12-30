@@ -9,7 +9,7 @@ Frequently Answered Questions
 * [How can I click on URLs posted in chat?](https://github.com/shazow/ssh-chat/wiki/FAQ#how-can-i-click-on-urls-posted-in-chat)
 * [Can I block users from connecting? How do I assign admins?](https://github.com/shazow/ssh-chat/wiki/FAQ#can-i-block-users-from-connecting-how-do-i-assign-admins)
 * [How do I add color escape codes to my motd file?](https://github.com/shazow/ssh-chat/wiki/FAQ#how-do-i-add-color-escape-codes-to-my-motd-file)
-* [How do I install ssh-chat and run it?](https://github.com/shazow/ssh-chat/wiki/FAQ/_edit#how-do-i-install-ssh-chat-and-run-it)
+* [How do I install ssh-chat and run it?](https://github.com/shazow/ssh-chat/wiki/FAQ#how-do-i-install-ssh-chat-and-run-it)
 
 ## Is this a replacement for IRC?
 
