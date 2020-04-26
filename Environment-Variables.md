@@ -27,6 +27,6 @@ To turn on a specific mode, you can run the following:
 ```bash
 $ TERM=bot ssh.chat
 # Or if you're not requesting a pty,
-$ ssh -o SetEnv TERM=bot ssh.chat
+$ ssh -o SetEnv "TERM=bot" ssh.chat
 ```
 
