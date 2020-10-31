@@ -4,5 +4,6 @@
 * chat.telegraphproject.com
 * chat.tember.ca
 * chatssh.com
+* comint.dev
 
 Do you run a public ssh-chat server? Add it here.
