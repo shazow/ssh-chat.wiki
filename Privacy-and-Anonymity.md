@@ -35,6 +35,8 @@ Redirects X11 connections over the ssh tunnel. THIS IS DANGEROUS as any remote u
 TODO<br/>
 
 # Page TODO:
+- Explain Thread modeling
+- Link to opsec resources
 - Investigate and finish mitigations section
 - Investigate other ssh clients<br/>
   - PuTTy<br/>
