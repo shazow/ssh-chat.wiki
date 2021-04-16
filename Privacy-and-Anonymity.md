@@ -30,6 +30,8 @@ Same issue as ssh-agent, but with PKCS11 Identities.<br/>
 Forwards your local connection to your authentication agent over the ssh tunnel. A malicious server can use this to attack your local machine.<br/>
 ### ForwardX11: <br/>
 Redirects X11 connections over the ssh tunnel. THIS IS DANGEROUS as any remote user that can bypass file restrictions can access your local X11 display! A malicious server or any server operating in a hostile environment can attack your local machine!<br/>
+### SSH Client Version String: <br/>
+Your client version string is sent in cleartext. Eavesdropping adversaries and the server will likely know what OS you are using and gain more information on your operations setup by looking at the version string. <br/>
 
 # Mitigations
 ### OpenSSH: <br/>
@@ -56,7 +58,10 @@ Explaination: <br/>
 TODO <br/>
 
 # Sources Referenced:
-
+List of Default keys and Disable SSH Agent from sending keys: <br/>
+https://serverfault.com/questions/139870/stop-ssh-client-from-offering-all-the-public-keys-it-can-find/515214#515214 <br/>
+Dangerous features to enable in OpenSSH Client while connecting to servers: <br/>
+https://unix.stackexchange.com/questions/106595/myth-or-reality-selinux-can-confine-the-root-user <br/>
 
 # Page TODO:
 - Explain Threat modeling
