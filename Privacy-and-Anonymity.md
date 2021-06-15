@@ -93,7 +93,7 @@ Then you can connect to the onion host with the command:
 `ssh <alias>`
 You are now connected to the onion chat server at `<hostname.onion>` with the username `<username>` using the key `<path/to/your/key>`
 
-Don't forget to follow the Mitigation recomandation for stay safe
+Don't forget to follow the [Mitigation recommandations](https://github.com/shazow/ssh-chat/wiki/Privacy-and-Anonymity#mitigations) for stay safe
  
 
 # Page TODO:
