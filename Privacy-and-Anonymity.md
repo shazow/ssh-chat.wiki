@@ -83,8 +83,9 @@ touch $HOME/.ssh/config
 Edit the config file and put this inside:
 
 ```
-Host <alias> 
-    hostname <hostname.onion> 
+Host <alias>
+    hostname <hostname.onion>
+    ProxyCommand /bin/nc -X 5 -x 127.0.0.1:9050 %h %p 
     user <username> 
     IdentityFile </path/to/your/key>
 ```
