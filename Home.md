@@ -16,4 +16,4 @@ Welcome to the `ssh-chat` wiki. Here you can find answers to questions, tips, an
 
 ## Questions
 
-See the FAQ page for more info.
+See the [FAQ page](https://github.com/shazow/ssh-chat/wiki/FAQ) for more info.
