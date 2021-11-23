@@ -94,4 +94,4 @@ $ sudo systemctl start ssh-chat                                     # starts the
 Additional resources:
 
 - https://impactcore.blogspot.ca/2017/09/ssh-chat-irc-like-chat-client-over-ssh.html
-- https://ozgur.kazancci.com/setup-ssh-chat-an-sshd-based-chat-server-on-openbsd/ #ssh-chat running under OpenBSD
+- https://ozgurkazancci.com/setup-ssh-chat-an-sshd-based-chat-server-on-openbsd/ #ssh-chat running under OpenBSD
