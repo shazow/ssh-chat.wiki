@@ -9,6 +9,6 @@
 * Tor onion service dedicated to the French Deep Web but not only, you must torrify your client to reach it (you can use torsocks or netcat) 
   * fdwchatylfgolsfr3zucg5autck5fgvd7g5mm3427fwoyxtmpznu6nyd.onion 
 * pod.zzz666.tk:64738
-  
+* chat.goomboldt.xyz
 
 Do you run a public ssh-chat server? Add it here.
