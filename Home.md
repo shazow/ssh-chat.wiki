@@ -17,3 +17,8 @@ Welcome to the `ssh-chat` wiki. Here you can find answers to questions, tips, an
 ## Questions
 
 See the [FAQ page](https://github.com/shazow/ssh-chat/wiki/FAQ) for more info.
+
+## Chatrooms
+
+* `ssh-chat`'s self-titled chat server, connect with `ssh user@ssh.chat`
+* `#ssh-chat` on [Matrix](https://matrix.to/#/#ssh-chat:matrix.org)
