@@ -10,5 +10,6 @@
   * fdwchatylfgolsfr3zucg5autck5fgvd7g5mm3427fwoyxtmpznu6nyd.onion 
 * pod.zzz667.tk:64738
 * chat.goomboldt.xyz
+* chat.xanyi.top
 
 Do you run a public ssh-chat server? Add it here.
