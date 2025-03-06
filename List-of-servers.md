@@ -11,6 +11,6 @@
 * pod.zzz667.tk:64738
 * chat.goomboldt.xyz
 * chat.xanyi.top
-* [twentytwo.town:1312](gemini://twentytwo.town/chat.gmi)
+* [twentytwo.town:1312](https://portal.mozz.us/gemini/twentytwo.town/chat.gmi)
 
 Do you run a public ssh-chat server? Add it here.
